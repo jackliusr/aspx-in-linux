@@ -1,0 +1,15 @@
+services:
+  todo-app:
+    build: .
+    container_name: aspx-todo-app
+    ports:
+      - "8080:80"
+    environment:
+      - MONO_ENVIRONMENT=production
+    restart: unless-stopped
+    networks:
+      - todo-network
+
+networks:
+  todo-network:
+    driver: bridge

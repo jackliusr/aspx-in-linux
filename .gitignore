@@ -1,0 +1,35 @@
+## Mono/ASP.NET specific
+bin/
+obj/
+*.dll
+*.pdb
+*.mdb
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+## Project Files
+packages/
+node_modules/
+
+## Logs
+logs/
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Temporary files
+temp/
+tmp/
+*.tmp
+.env.local
+
+## Docker
+.dockerignore
+docker-compose.override.yml
